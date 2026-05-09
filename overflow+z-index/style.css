@@ -1,0 +1,14 @@
+.card {
+    position: relative;
+    width: 250px;
+    height: 150px;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(220, 20, 60, 0.9);
+    color: white;
+}
